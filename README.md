@@ -2,7 +2,7 @@
 
 Code, data and results for the manuscript:
 
-> Al-Ars ZT. *Classification or Survival? Leakage, Miscalibration and External Validation of Breast Cancer Risk Prediction in Four Cohorts.* (manuscript submitted for publication)
+> Al-Ars ZT. *Rebalanced Classifiers Miscalibrate Breast Cancer Risk: A Four-Cohort Study with External Validation.* (manuscript submitted for publication)
 
 The study compares binary classifiers (logistic regression, random forest, XGBoost, each with no correction, class weights, SMOTE or ADASYN) with censoring-aware survival models (penalised Cox, random survival forest, gradient-boosted survival) on the 198 patients of the Wisconsin Prognostic Breast Cancer (WPBC) data, and measures how much SMOTE applied before the data split inflates performance. Predictions are scored as risk of recurrence by 24 and 36 months with Uno's C, time-dependent AUC, IPCW Brier score, the index of prediction accuracy and observed/expected ratios.
 
