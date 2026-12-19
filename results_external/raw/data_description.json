@@ -1,0 +1,38 @@
+{
+ "rotterdam": {
+  "n": 1546,
+  "events": 965,
+  "median_followup_censored": 84.0,
+  "censored_before_36": 13,
+  "km_risk_36": 0.41963529855271986,
+  "censored_before_60": 57,
+  "km_risk_60": 0.560071548359344,
+  "mean_age": 55.97542043984476,
+  "mean_postmenopausal": 0.5937904269081501,
+  "mean_size_20_50": 0.5064683053040103,
+  "mean_size_gt50": 0.16946959896507116,
+  "mean_grade3": 0.7613195342820182,
+  "mean_nodes": 5.155886157826649,
+  "mean_log_pgr": 3.4116441509288222,
+  "mean_log_er": 3.8056243365035627,
+  "mean_hormon": 0.21927554980595085
+ },
+ "gbsg": {
+  "n": 686,
+  "events": 299,
+  "median_followup_censored": 47.408624229979466,
+  "censored_before_36": 131,
+  "km_risk_36": 0.3573796176204235,
+  "censored_before_60": 280,
+  "km_risk_60": 0.5083551297059947,
+  "mean_age": 53.052478134110785,
+  "mean_postmenopausal": 0.577259475218659,
+  "mean_size_20_50": 0.6603498542274052,
+  "mean_size_gt50": 0.07725947521865889,
+  "mean_grade3": 0.23469387755102042,
+  "mean_nodes": 4.833819241982507,
+  "mean_log_pgr": 3.34946693910345,
+  "mean_log_er": 3.3509284174485745,
+  "mean_hormon": 0.358600583090379
+ }
+}

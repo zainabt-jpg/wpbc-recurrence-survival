@@ -1,0 +1,1602 @@
+{
+"classifier|LR|none|int|bin_auc": [
+0.7082,
+0.6797,
+0.7366
+],
+"classifier|LR|none|int|uno_c": [
+0.6734,
+0.654,
+0.6929
+],
+"classifier|LR|none|int|td_auc_36": [
+0.721,
+0.692,
+0.7499
+],
+"classifier|LR|none|int|td_auc_60": [
+0.7129,
+0.6827,
+0.743
+],
+"classifier|LR|none|int|ipa_36": [
+-0.0363,
+-0.0882,
+0.0156
+],
+"classifier|LR|none|int|ipa_60": [
+0.1131,
+0.0795,
+0.1468
+],
+"classifier|LR|none|int|oe_36": [
+0.6721,
+0.6413,
+0.7028
+],
+"classifier|LR|none|int|oe_60": [
+0.8971,
+0.8718,
+0.9225
+],
+"classifier|LR|class_weight|int|bin_auc": [
+0.7076,
+0.6791,
+0.7361
+],
+"classifier|LR|class_weight|int|uno_c": [
+0.673,
+0.6535,
+0.6924
+],
+"classifier|LR|class_weight|int|td_auc_36": [
+0.7203,
+0.6916,
+0.749
+],
+"classifier|LR|class_weight|int|td_auc_60": [
+0.7119,
+0.682,
+0.7418
+],
+"classifier|LR|class_weight|int|ipa_36": [
+0.0973,
+0.0566,
+0.1381
+],
+"classifier|LR|class_weight|int|ipa_60": [
+0.1185,
+0.085,
+0.152
+],
+"classifier|LR|class_weight|int|oe_36": [
+0.8129,
+0.774,
+0.8517
+],
+"classifier|LR|class_weight|int|oe_60": [
+1.0851,
+1.0495,
+1.1208
+],
+"classifier|LR|smote|int|bin_auc": [
+0.7087,
+0.6808,
+0.7365
+],
+"classifier|LR|smote|int|uno_c": [
+0.6737,
+0.6546,
+0.6929
+],
+"classifier|LR|smote|int|td_auc_36": [
+0.721,
+0.6913,
+0.7506
+],
+"classifier|LR|smote|int|td_auc_60": [
+0.7134,
+0.6826,
+0.7441
+],
+"classifier|LR|smote|int|ipa_36": [
+0.0958,
+0.0527,
+0.1388
+],
+"classifier|LR|smote|int|ipa_60": [
+0.1188,
+0.0844,
+0.1532
+],
+"classifier|LR|smote|int|oe_36": [
+0.8095,
+0.7715,
+0.8476
+],
+"classifier|LR|smote|int|oe_60": [
+1.0807,
+1.0456,
+1.1159
+],
+"classifier|LR|adasyn|int|bin_auc": [
+0.7084,
+0.6799,
+0.7368
+],
+"classifier|LR|adasyn|int|uno_c": [
+0.6735,
+0.6545,
+0.6925
+],
+"classifier|LR|adasyn|int|td_auc_36": [
+0.7219,
+0.6936,
+0.7502
+],
+"classifier|LR|adasyn|int|td_auc_60": [
+0.7135,
+0.6838,
+0.7432
+],
+"classifier|LR|adasyn|int|ipa_36": [
+0.0979,
+0.0575,
+0.1383
+],
+"classifier|LR|adasyn|int|ipa_60": [
+0.1137,
+0.0809,
+0.1465
+],
+"classifier|LR|adasyn|int|oe_36": [
+0.8216,
+0.7683,
+0.8749
+],
+"classifier|LR|adasyn|int|oe_60": [
+1.0963,
+1.0492,
+1.1434
+],
+"classifier|RF|none|int|bin_auc": [
+0.7008,
+0.6743,
+0.7272
+],
+"classifier|RF|none|int|uno_c": [
+0.6652,
+0.646,
+0.6845
+],
+"classifier|RF|none|int|td_auc_36": [
+0.7108,
+0.6856,
+0.7359
+],
+"classifier|RF|none|int|td_auc_60": [
+0.7063,
+0.6783,
+0.7344
+],
+"classifier|RF|none|int|ipa_36": [
+-0.0483,
+-0.0945,
+-0.002
+],
+"classifier|RF|none|int|ipa_60": [
+0.1112,
+0.0771,
+0.1453
+],
+"classifier|RF|none|int|oe_36": [
+0.6724,
+0.6428,
+0.702
+],
+"classifier|RF|none|int|oe_60": [
+0.8976,
+0.8716,
+0.9237
+],
+"classifier|RF|class_weight|int|bin_auc": [
+0.6969,
+0.6682,
+0.7256
+],
+"classifier|RF|class_weight|int|uno_c": [
+0.663,
+0.6426,
+0.6835
+],
+"classifier|RF|class_weight|int|td_auc_36": [
+0.7081,
+0.6821,
+0.7341
+],
+"classifier|RF|class_weight|int|td_auc_60": [
+0.7023,
+0.6701,
+0.7346
+],
+"classifier|RF|class_weight|int|ipa_36": [
+0.0757,
+0.0363,
+0.115
+],
+"classifier|RF|class_weight|int|ipa_60": [
+0.1176,
+0.0806,
+0.1545
+],
+"classifier|RF|class_weight|int|oe_36": [
+0.7958,
+0.7568,
+0.8348
+],
+"classifier|RF|class_weight|int|oe_60": [
+1.0624,
+1.0232,
+1.1016
+],
+"classifier|RF|smote|int|bin_auc": [
+0.6984,
+0.6703,
+0.7265
+],
+"classifier|RF|smote|int|uno_c": [
+0.6618,
+0.6414,
+0.6823
+],
+"classifier|RF|smote|int|td_auc_36": [
+0.7069,
+0.6798,
+0.7339
+],
+"classifier|RF|smote|int|td_auc_60": [
+0.7039,
+0.6723,
+0.7356
+],
+"classifier|RF|smote|int|ipa_36": [
+0.0641,
+0.0195,
+0.1087
+],
+"classifier|RF|smote|int|ipa_60": [
+0.1229,
+0.0835,
+0.1622
+],
+"classifier|RF|smote|int|oe_36": [
+0.7791,
+0.7454,
+0.8128
+],
+"classifier|RF|smote|int|oe_60": [
+1.0402,
+1.0053,
+1.075
+],
+"classifier|RF|adasyn|int|bin_auc": [
+0.6944,
+0.6648,
+0.724
+],
+"classifier|RF|adasyn|int|uno_c": [
+0.659,
+0.6386,
+0.6793
+],
+"classifier|RF|adasyn|int|td_auc_36": [
+0.7021,
+0.675,
+0.7292
+],
+"classifier|RF|adasyn|int|td_auc_60": [
+0.7002,
+0.6687,
+0.7316
+],
+"classifier|RF|adasyn|int|ipa_36": [
+0.0643,
+0.0236,
+0.1049
+],
+"classifier|RF|adasyn|int|ipa_60": [
+0.1151,
+0.08,
+0.1501
+],
+"classifier|RF|adasyn|int|oe_36": [
+0.7902,
+0.7452,
+0.8353
+],
+"classifier|RF|adasyn|int|oe_60": [
+1.0547,
+1.0131,
+1.0963
+],
+"classifier|XGB|none|int|bin_auc": [
+0.7042,
+0.6743,
+0.7341
+],
+"classifier|XGB|none|int|uno_c": [
+0.6657,
+0.6459,
+0.6854
+],
+"classifier|XGB|none|int|td_auc_36": [
+0.7086,
+0.6811,
+0.736
+],
+"classifier|XGB|none|int|td_auc_60": [
+0.708,
+0.6753,
+0.7406
+],
+"classifier|XGB|none|int|ipa_36": [
+-0.0548,
+-0.1058,
+-0.0038
+],
+"classifier|XGB|none|int|ipa_60": [
+0.11,
+0.0658,
+0.1543
+],
+"classifier|XGB|none|int|oe_36": [
+0.6705,
+0.6414,
+0.6996
+],
+"classifier|XGB|none|int|oe_60": [
+0.8951,
+0.8688,
+0.9214
+],
+"classifier|XGB|class_weight|int|bin_auc": [
+0.7043,
+0.6737,
+0.7349
+],
+"classifier|XGB|class_weight|int|uno_c": [
+0.6654,
+0.6454,
+0.6854
+],
+"classifier|XGB|class_weight|int|td_auc_36": [
+0.7081,
+0.6803,
+0.7359
+],
+"classifier|XGB|class_weight|int|td_auc_60": [
+0.7076,
+0.6757,
+0.7395
+],
+"classifier|XGB|class_weight|int|ipa_36": [
+0.0743,
+0.0315,
+0.1171
+],
+"classifier|XGB|class_weight|int|ipa_60": [
+0.1208,
+0.0786,
+0.163
+],
+"classifier|XGB|class_weight|int|oe_36": [
+0.7972,
+0.7623,
+0.832
+],
+"classifier|XGB|class_weight|int|oe_60": [
+1.0644,
+1.029,
+1.0997
+],
+"classifier|XGB|smote|int|bin_auc": [
+0.7032,
+0.6721,
+0.7343
+],
+"classifier|XGB|smote|int|uno_c": [
+0.6637,
+0.645,
+0.6825
+],
+"classifier|XGB|smote|int|td_auc_36": [
+0.7071,
+0.681,
+0.7332
+],
+"classifier|XGB|smote|int|td_auc_60": [
+0.7075,
+0.6747,
+0.7403
+],
+"classifier|XGB|smote|int|ipa_36": [
+0.0514,
+0.0088,
+0.094
+],
+"classifier|XGB|smote|int|ipa_60": [
+0.1249,
+0.0809,
+0.169
+],
+"classifier|XGB|smote|int|oe_36": [
+0.7642,
+0.7325,
+0.7959
+],
+"classifier|XGB|smote|int|oe_60": [
+1.0203,
+0.9887,
+1.0519
+],
+"classifier|XGB|adasyn|int|bin_auc": [
+0.697,
+0.6661,
+0.7279
+],
+"classifier|XGB|adasyn|int|uno_c": [
+0.6604,
+0.641,
+0.6799
+],
+"classifier|XGB|adasyn|int|td_auc_36": [
+0.7022,
+0.677,
+0.7274
+],
+"classifier|XGB|adasyn|int|td_auc_60": [
+0.7027,
+0.6692,
+0.7362
+],
+"classifier|XGB|adasyn|int|ipa_36": [
+0.0538,
+0.0106,
+0.0971
+],
+"classifier|XGB|adasyn|int|ipa_60": [
+0.1186,
+0.0777,
+0.1595
+],
+"classifier|XGB|adasyn|int|oe_36": [
+0.7749,
+0.7327,
+0.8171
+],
+"classifier|XGB|adasyn|int|oe_60": [
+1.0342,
+0.9974,
+1.0711
+],
+"survival|Cox|none|int|bin_auc": [
+0.6997,
+0.6748,
+0.7245
+],
+"survival|Cox|none|int|uno_c": [
+0.6741,
+0.6561,
+0.692
+],
+"survival|Cox|none|int|td_auc_36": [
+0.7212,
+0.6937,
+0.7488
+],
+"survival|Cox|none|int|td_auc_60": [
+0.7122,
+0.6863,
+0.7381
+],
+"survival|Cox|none|int|ipa_36": [
+0.122,
+0.0971,
+0.1468
+],
+"survival|Cox|none|int|ipa_60": [
+0.1215,
+0.096,
+0.1471
+],
+"survival|Cox|none|int|oe_36": [
+0.9828,
+0.9246,
+1.041
+],
+"survival|Cox|none|int|oe_60": [
+0.9861,
+0.952,
+1.0201
+],
+"survival|RSF|none|int|bin_auc": [
+0.7,
+0.6765,
+0.7235
+],
+"survival|RSF|none|int|uno_c": [
+0.6715,
+0.6525,
+0.6905
+],
+"survival|RSF|none|int|td_auc_36": [
+0.7217,
+0.6954,
+0.7481
+],
+"survival|RSF|none|int|td_auc_60": [
+0.7132,
+0.686,
+0.7404
+],
+"survival|RSF|none|int|ipa_36": [
+0.1402,
+0.1108,
+0.1696
+],
+"survival|RSF|none|int|ipa_60": [
+0.1327,
+0.1023,
+0.1631
+],
+"survival|RSF|none|int|oe_36": [
+0.9994,
+0.9422,
+1.0566
+],
+"survival|RSF|none|int|oe_60": [
+0.9995,
+0.9631,
+1.0359
+],
+"survival|GBS|none|int|bin_auc": [
+0.7073,
+0.6794,
+0.7353
+],
+"survival|GBS|none|int|uno_c": [
+0.6732,
+0.6539,
+0.6926
+],
+"survival|GBS|none|int|td_auc_36": [
+0.7186,
+0.6925,
+0.7448
+],
+"survival|GBS|none|int|td_auc_60": [
+0.7161,
+0.6881,
+0.7441
+],
+"survival|GBS|none|int|ipa_36": [
+0.1354,
+0.104,
+0.1668
+],
+"survival|GBS|none|int|ipa_60": [
+0.135,
+0.0997,
+0.1703
+],
+"survival|GBS|none|int|oe_36": [
+0.9702,
+0.9155,
+1.025
+],
+"survival|GBS|none|int|oe_60": [
+0.9733,
+0.9398,
+1.0068
+],
+"classifier|LR|none|ext|bin_auc": [
+0.6673,
+0.6275,
+0.7051
+],
+"classifier|LR|none|ext|uno_c": [
+0.6588,
+0.6298,
+0.6877
+],
+"classifier|LR|none|ext|td_auc_36": [
+0.7286,
+0.6881,
+0.768
+],
+"classifier|LR|none|ext|td_auc_60": [
+0.7295,
+0.6723,
+0.7787
+],
+"classifier|LR|none|ext|ipa_36": [
+0.0098,
+-0.0721,
+0.0794
+],
+"classifier|LR|none|ext|ipa_60": [
+0.1576,
+0.085,
+0.2144
+],
+"classifier|LR|none|ext|oe_36": [
+0.6581,
+0.5971,
+0.7205
+],
+"classifier|LR|none|ext|oe_60": [
+0.9361,
+0.8565,
+1.0208
+],
+"classifier|LR|class_weight|ext|bin_auc": [
+0.6664,
+0.6254,
+0.7046
+],
+"classifier|LR|class_weight|ext|uno_c": [
+0.658,
+0.6286,
+0.6869
+],
+"classifier|LR|class_weight|ext|td_auc_36": [
+0.7272,
+0.6867,
+0.7667
+],
+"classifier|LR|class_weight|ext|td_auc_60": [
+0.7289,
+0.6717,
+0.7781
+],
+"classifier|LR|class_weight|ext|ipa_36": [
+0.1291,
+0.0687,
+0.1829
+],
+"classifier|LR|class_weight|ext|ipa_60": [
+0.1231,
+0.0403,
+0.1849
+],
+"classifier|LR|class_weight|ext|oe_36": [
+0.8246,
+0.7502,
+0.9031
+],
+"classifier|LR|class_weight|ext|oe_60": [
+1.1729,
+1.0714,
+1.2806
+],
+"classifier|LR|smote|ext|bin_auc": [
+0.669,
+0.63,
+0.707
+],
+"classifier|LR|smote|ext|uno_c": [
+0.6603,
+0.6303,
+0.6898
+],
+"classifier|LR|smote|ext|td_auc_36": [
+0.7311,
+0.6909,
+0.7697
+],
+"classifier|LR|smote|ext|td_auc_60": [
+0.7284,
+0.6711,
+0.7764
+],
+"classifier|LR|smote|ext|ipa_36": [
+0.1307,
+0.0717,
+0.1862
+],
+"classifier|LR|smote|ext|ipa_60": [
+0.1242,
+0.0408,
+0.1864
+],
+"classifier|LR|smote|ext|oe_36": [
+0.8154,
+0.741,
+0.8943
+],
+"classifier|LR|smote|ext|oe_60": [
+1.1599,
+1.0584,
+1.2666
+],
+"classifier|LR|adasyn|ext|bin_auc": [
+0.6694,
+0.6282,
+0.7084
+],
+"classifier|LR|adasyn|ext|uno_c": [
+0.6613,
+0.6308,
+0.6919
+],
+"classifier|LR|adasyn|ext|td_auc_36": [
+0.7312,
+0.6908,
+0.7706
+],
+"classifier|LR|adasyn|ext|td_auc_60": [
+0.7291,
+0.6715,
+0.7757
+],
+"classifier|LR|adasyn|ext|ipa_36": [
+0.1388,
+0.0819,
+0.193
+],
+"classifier|LR|adasyn|ext|ipa_60": [
+0.1141,
+0.0321,
+0.1771
+],
+"classifier|LR|adasyn|ext|oe_36": [
+0.8435,
+0.7671,
+0.9264
+],
+"classifier|LR|adasyn|ext|oe_60": [
+1.1999,
+1.0945,
+1.31
+],
+"classifier|RF|none|ext|bin_auc": [
+0.6616,
+0.6237,
+0.7003
+],
+"classifier|RF|none|ext|uno_c": [
+0.6521,
+0.6219,
+0.6808
+],
+"classifier|RF|none|ext|td_auc_36": [
+0.7243,
+0.6847,
+0.7625
+],
+"classifier|RF|none|ext|td_auc_60": [
+0.6948,
+0.6408,
+0.7437
+],
+"classifier|RF|none|ext|ipa_36": [
+-0.0439,
+-0.1333,
+0.0341
+],
+"classifier|RF|none|ext|ipa_60": [
+0.105,
+0.0422,
+0.1595
+],
+"classifier|RF|none|ext|oe_36": [
+0.6305,
+0.5742,
+0.6906
+],
+"classifier|RF|none|ext|oe_60": [
+0.8969,
+0.8191,
+0.976
+],
+"classifier|RF|class_weight|ext|bin_auc": [
+0.6655,
+0.6278,
+0.7045
+],
+"classifier|RF|class_weight|ext|uno_c": [
+0.6551,
+0.6255,
+0.6829
+],
+"classifier|RF|class_weight|ext|td_auc_36": [
+0.7279,
+0.6891,
+0.7655
+],
+"classifier|RF|class_weight|ext|td_auc_60": [
+0.6986,
+0.6427,
+0.7472
+],
+"classifier|RF|class_weight|ext|ipa_36": [
+0.1025,
+0.0431,
+0.156
+],
+"classifier|RF|class_weight|ext|ipa_60": [
+0.1095,
+0.0421,
+0.1663
+],
+"classifier|RF|class_weight|ext|oe_36": [
+0.774,
+0.7037,
+0.8455
+],
+"classifier|RF|class_weight|ext|oe_60": [
+1.101,
+1.0071,
+1.1969
+],
+"classifier|RF|smote|ext|bin_auc": [
+0.6576,
+0.6191,
+0.699
+],
+"classifier|RF|smote|ext|uno_c": [
+0.6498,
+0.62,
+0.6808
+],
+"classifier|RF|smote|ext|td_auc_36": [
+0.7232,
+0.6843,
+0.762
+],
+"classifier|RF|smote|ext|td_auc_60": [
+0.6916,
+0.637,
+0.7447
+],
+"classifier|RF|smote|ext|ipa_36": [
+0.0851,
+0.0147,
+0.1462
+],
+"classifier|RF|smote|ext|ipa_60": [
+0.1085,
+0.0354,
+0.1739
+],
+"classifier|RF|smote|ext|oe_36": [
+0.7498,
+0.6832,
+0.8206
+],
+"classifier|RF|smote|ext|oe_60": [
+1.0666,
+0.9756,
+1.1612
+],
+"classifier|RF|adasyn|ext|bin_auc": [
+0.6553,
+0.6171,
+0.6962
+],
+"classifier|RF|adasyn|ext|uno_c": [
+0.6475,
+0.6183,
+0.6782
+],
+"classifier|RF|adasyn|ext|td_auc_36": [
+0.7217,
+0.6811,
+0.7598
+],
+"classifier|RF|adasyn|ext|td_auc_60": [
+0.6882,
+0.6365,
+0.7383
+],
+"classifier|RF|adasyn|ext|ipa_36": [
+0.0984,
+0.0344,
+0.153
+],
+"classifier|RF|adasyn|ext|ipa_60": [
+0.0983,
+0.0264,
+0.1633
+],
+"classifier|RF|adasyn|ext|oe_36": [
+0.7785,
+0.71,
+0.8511
+],
+"classifier|RF|adasyn|ext|oe_60": [
+1.1074,
+1.0123,
+1.2041
+],
+"classifier|XGB|none|ext|bin_auc": [
+0.6733,
+0.6356,
+0.7126
+],
+"classifier|XGB|none|ext|uno_c": [
+0.6603,
+0.6298,
+0.69
+],
+"classifier|XGB|none|ext|td_auc_36": [
+0.7296,
+0.6909,
+0.7685
+],
+"classifier|XGB|none|ext|td_auc_60": [
+0.6999,
+0.6452,
+0.753
+],
+"classifier|XGB|none|ext|ipa_36": [
+-0.0019,
+-0.1034,
+0.0766
+],
+"classifier|XGB|none|ext|ipa_60": [
+0.1171,
+0.0385,
+0.1838
+],
+"classifier|XGB|none|ext|oe_36": [
+0.6537,
+0.5946,
+0.7151
+],
+"classifier|XGB|none|ext|oe_60": [
+0.9298,
+0.8487,
+1.0115
+],
+"classifier|XGB|class_weight|ext|bin_auc": [
+0.6716,
+0.6332,
+0.7118
+],
+"classifier|XGB|class_weight|ext|uno_c": [
+0.6601,
+0.6294,
+0.6905
+],
+"classifier|XGB|class_weight|ext|td_auc_36": [
+0.7304,
+0.6908,
+0.7711
+],
+"classifier|XGB|class_weight|ext|td_auc_60": [
+0.7009,
+0.6471,
+0.7532
+],
+"classifier|XGB|class_weight|ext|ipa_36": [
+0.1229,
+0.0555,
+0.1799
+],
+"classifier|XGB|class_weight|ext|ipa_60": [
+0.1006,
+0.0185,
+0.1768
+],
+"classifier|XGB|class_weight|ext|oe_36": [
+0.8033,
+0.732,
+0.8804
+],
+"classifier|XGB|class_weight|ext|oe_60": [
+1.1427,
+1.0427,
+1.2454
+],
+"classifier|XGB|smote|ext|bin_auc": [
+0.6714,
+0.6351,
+0.7131
+],
+"classifier|XGB|smote|ext|uno_c": [
+0.6599,
+0.6305,
+0.6914
+],
+"classifier|XGB|smote|ext|td_auc_36": [
+0.7318,
+0.6906,
+0.7716
+],
+"classifier|XGB|smote|ext|td_auc_60": [
+0.7034,
+0.6509,
+0.7573
+],
+"classifier|XGB|smote|ext|ipa_36": [
+0.1096,
+0.0347,
+0.1739
+],
+"classifier|XGB|smote|ext|ipa_60": [
+0.1183,
+0.0392,
+0.1934
+],
+"classifier|XGB|smote|ext|oe_36": [
+0.7673,
+0.6992,
+0.8377
+],
+"classifier|XGB|smote|ext|oe_60": [
+1.0914,
+0.9967,
+1.1872
+],
+"classifier|XGB|adasyn|ext|bin_auc": [
+0.6766,
+0.6409,
+0.7177
+],
+"classifier|XGB|adasyn|ext|uno_c": [
+0.6626,
+0.6328,
+0.693
+],
+"classifier|XGB|adasyn|ext|td_auc_36": [
+0.7352,
+0.6933,
+0.775
+],
+"classifier|XGB|adasyn|ext|td_auc_60": [
+0.7054,
+0.6522,
+0.7576
+],
+"classifier|XGB|adasyn|ext|ipa_36": [
+0.1272,
+0.0594,
+0.1845
+],
+"classifier|XGB|adasyn|ext|ipa_60": [
+0.1183,
+0.0418,
+0.1864
+],
+"classifier|XGB|adasyn|ext|oe_36": [
+0.7939,
+0.7236,
+0.8674
+],
+"classifier|XGB|adasyn|ext|oe_60": [
+1.1293,
+1.0312,
+1.2263
+],
+"survival|Cox|none|ext|bin_auc": [
+0.674,
+0.6317,
+0.712
+],
+"survival|Cox|none|ext|uno_c": [
+0.6655,
+0.6353,
+0.6936
+],
+"survival|Cox|none|ext|td_auc_36": [
+0.7334,
+0.6919,
+0.7731
+],
+"survival|Cox|none|ext|td_auc_60": [
+0.7364,
+0.6743,
+0.7863
+],
+"survival|Cox|none|ext|ipa_36": [
+0.1441,
+0.1029,
+0.184
+],
+"survival|Cox|none|ext|ipa_60": [
+0.1545,
+0.0856,
+0.2017
+],
+"survival|Cox|none|ext|oe_36": [
+0.9731,
+0.8848,
+1.063
+],
+"survival|Cox|none|ext|oe_60": [
+1.0182,
+0.9327,
+1.11
+],
+"survival|RSF|none|ext|bin_auc": [
+0.6689,
+0.63,
+0.7071
+],
+"survival|RSF|none|ext|uno_c": [
+0.6616,
+0.6337,
+0.6914
+],
+"survival|RSF|none|ext|td_auc_36": [
+0.7366,
+0.6973,
+0.7762
+],
+"survival|RSF|none|ext|td_auc_60": [
+0.7074,
+0.6489,
+0.7571
+],
+"survival|RSF|none|ext|ipa_36": [
+0.159,
+0.1054,
+0.2082
+],
+"survival|RSF|none|ext|ipa_60": [
+0.1341,
+0.0586,
+0.1955
+],
+"survival|RSF|none|ext|oe_36": [
+0.9562,
+0.8695,
+1.043
+],
+"survival|RSF|none|ext|oe_60": [
+1.0066,
+0.9216,
+1.0934
+],
+"survival|GBS|none|ext|bin_auc": [
+0.6751,
+0.638,
+0.7155
+],
+"survival|GBS|none|ext|uno_c": [
+0.6616,
+0.6314,
+0.6897
+],
+"survival|GBS|none|ext|td_auc_36": [
+0.737,
+0.6975,
+0.7749
+],
+"survival|GBS|none|ext|td_auc_60": [
+0.7044,
+0.6504,
+0.7567
+],
+"survival|GBS|none|ext|ipa_36": [
+0.1581,
+0.1079,
+0.2031
+],
+"survival|GBS|none|ext|ipa_60": [
+0.1338,
+0.0581,
+0.1964
+],
+"survival|GBS|none|ext|oe_36": [
+0.9389,
+0.8555,
+1.0239
+],
+"survival|GBS|none|ext|oe_60": [
+0.9872,
+0.902,
+1.0736
+],
+"S1_fixed_horizon|classifier_horizon|LR|none|uno_c": [
+0.6702,
+0.6397,
+0.6976
+],
+"S1_fixed_horizon|classifier_horizon|LR|none|ipa_36": [
+0.1653,
+0.1148,
+0.2163
+],
+"S1_fixed_horizon|classifier_horizon|LR|none|ipa_60": [
+0.1663,
+0.0889,
+0.2208
+],
+"S1_fixed_horizon|classifier_horizon|LR|none|oe_36": [
+0.9942,
+0.9071,
+1.0893
+],
+"S1_fixed_horizon|classifier_horizon|LR|none|oe_60": [
+1.0059,
+0.9215,
+1.0971
+],
+"S1_fixed_horizon|classifier_horizon|LR|smote|uno_c": [
+0.6683,
+0.6378,
+0.6958
+],
+"S1_fixed_horizon|classifier_horizon|LR|smote|ipa_36": [
+0.1533,
+0.0904,
+0.2105
+],
+"S1_fixed_horizon|classifier_horizon|LR|smote|ipa_60": [
+0.1329,
+0.0479,
+0.2001
+],
+"S1_fixed_horizon|classifier_horizon|LR|smote|oe_36": [
+0.8554,
+0.7794,
+0.9381
+],
+"S1_fixed_horizon|classifier_horizon|LR|smote|oe_60": [
+1.1602,
+1.0594,
+1.2656
+],
+"S1_fixed_horizon|classifier_horizon|XGB|none|uno_c": [
+0.6667,
+0.6372,
+0.6936
+],
+"S1_fixed_horizon|classifier_horizon|XGB|none|ipa_36": [
+0.1578,
+0.0951,
+0.21
+],
+"S1_fixed_horizon|classifier_horizon|XGB|none|ipa_60": [
+0.136,
+0.0571,
+0.2049
+],
+"S1_fixed_horizon|classifier_horizon|XGB|none|oe_36": [
+0.995,
+0.9055,
+1.0861
+],
+"S1_fixed_horizon|classifier_horizon|XGB|none|oe_60": [
+1.0049,
+0.9171,
+1.0944
+],
+"S1_fixed_horizon|classifier_horizon|XGB|smote|uno_c": [
+0.6629,
+0.6336,
+0.6913
+],
+"S1_fixed_horizon|classifier_horizon|XGB|smote|ipa_36": [
+0.1344,
+0.0638,
+0.2004
+],
+"S1_fixed_horizon|classifier_horizon|XGB|smote|ipa_60": [
+0.1112,
+0.0289,
+0.1917
+],
+"S1_fixed_horizon|classifier_horizon|XGB|smote|oe_36": [
+0.8791,
+0.8003,
+0.9593
+],
+"S1_fixed_horizon|classifier_horizon|XGB|smote|oe_60": [
+1.1437,
+1.0446,
+1.243
+],
+"S2_full_followup|classifier|LR|none|uno_c": [
+0.6509,
+0.6209,
+0.6807
+],
+"S2_full_followup|classifier|LR|none|ipa_36": [
+-0.1445,
+-0.2602,
+-0.053
+],
+"S2_full_followup|classifier|LR|none|ipa_60": [
+0.1218,
+0.0407,
+0.1873
+],
+"S2_full_followup|classifier|LR|none|oe_36": [
+0.5807,
+0.5278,
+0.6366
+],
+"S2_full_followup|classifier|LR|none|oe_60": [
+0.8261,
+0.7547,
+0.9001
+],
+"S2_full_followup|classifier|LR|smote|uno_c": [
+0.6534,
+0.6229,
+0.683
+],
+"S2_full_followup|classifier|LR|smote|ipa_36": [
+0.1067,
+0.0409,
+0.1719
+],
+"S2_full_followup|classifier|LR|smote|ipa_60": [
+0.1332,
+0.0494,
+0.2026
+],
+"S2_full_followup|classifier|LR|smote|oe_36": [
+0.7921,
+0.7218,
+0.8708
+],
+"S2_full_followup|classifier|LR|smote|oe_60": [
+1.1268,
+1.0259,
+1.232
+],
+"S2_full_followup|classifier|XGB|none|uno_c": [
+0.6571,
+0.6269,
+0.6857
+],
+"S2_full_followup|classifier|XGB|none|ipa_36": [
+-0.1528,
+-0.2732,
+-0.0543
+],
+"S2_full_followup|classifier|XGB|none|ipa_60": [
+0.0823,
+-0.0058,
+0.1543
+],
+"S2_full_followup|classifier|XGB|none|oe_36": [
+0.5784,
+0.5249,
+0.6325
+],
+"S2_full_followup|classifier|XGB|none|oe_60": [
+0.8228,
+0.7519,
+0.895
+],
+"S2_full_followup|classifier|XGB|smote|uno_c": [
+0.6472,
+0.6167,
+0.6773
+],
+"S2_full_followup|classifier|XGB|smote|ipa_36": [
+0.0077,
+-0.0846,
+0.0833
+],
+"S2_full_followup|classifier|XGB|smote|ipa_60": [
+0.1193,
+0.0392,
+0.1902
+],
+"S2_full_followup|classifier|XGB|smote|oe_36": [
+0.685,
+0.6228,
+0.7495
+],
+"S2_full_followup|classifier|XGB|smote|oe_60": [
+0.9744,
+0.8892,
+1.0622
+],
+"S2_full_followup|survival|Cox|none|uno_c": [
+0.6626,
+0.6321,
+0.6904
+],
+"S2_full_followup|survival|Cox|none|ipa_36": [
+0.1377,
+0.0973,
+0.1773
+],
+"S2_full_followup|survival|Cox|none|ipa_60": [
+0.1492,
+0.0819,
+0.1933
+],
+"S2_full_followup|survival|Cox|none|oe_36": [
+0.9698,
+0.8815,
+1.0611
+],
+"S2_full_followup|survival|Cox|none|oe_60": [
+1.0142,
+0.9286,
+1.1059
+],
+"S2_full_followup|survival|GBS|none|uno_c": [
+0.6622,
+0.6312,
+0.6912
+],
+"S2_full_followup|survival|GBS|none|ipa_36": [
+0.1538,
+0.1072,
+0.1954
+],
+"S2_full_followup|survival|GBS|none|ipa_60": [
+0.1376,
+0.0652,
+0.1961
+],
+"S2_full_followup|survival|GBS|none|oe_36": [
+0.9362,
+0.8517,
+1.0202
+],
+"S2_full_followup|survival|GBS|none|oe_60": [
+0.9823,
+0.8974,
+1.0688
+],
+"S3_all_nodes|classifier|LR|none|uno_c": [
+0.6524,
+0.6216,
+0.6793
+],
+"S3_all_nodes|classifier|LR|none|ipa_36": [
+0.0562,
+-0.0208,
+0.1241
+],
+"S3_all_nodes|classifier|LR|none|ipa_60": [
+0.1429,
+0.0618,
+0.2044
+],
+"S3_all_nodes|classifier|LR|none|oe_36": [
+0.695,
+0.6325,
+0.7618
+],
+"S3_all_nodes|classifier|LR|none|oe_60": [
+0.9887,
+0.9042,
+1.08
+],
+"S3_all_nodes|classifier|LR|smote|uno_c": [
+0.6517,
+0.6208,
+0.6788
+],
+"S3_all_nodes|classifier|LR|smote|ipa_36": [
+0.0509,
+-0.0273,
+0.1195
+],
+"S3_all_nodes|classifier|LR|smote|ipa_60": [
+0.1425,
+0.0612,
+0.2041
+],
+"S3_all_nodes|classifier|LR|smote|oe_36": [
+0.6908,
+0.6287,
+0.7571
+],
+"S3_all_nodes|classifier|LR|smote|oe_60": [
+0.9826,
+0.8987,
+1.0738
+],
+"S3_all_nodes|classifier|XGB|none|uno_c": [
+0.6591,
+0.6284,
+0.686
+],
+"S3_all_nodes|classifier|XGB|none|ipa_36": [
+0.0057,
+-0.0967,
+0.0822
+],
+"S3_all_nodes|classifier|XGB|none|ipa_60": [
+0.12,
+0.0436,
+0.1833
+],
+"S3_all_nodes|classifier|XGB|none|oe_36": [
+0.6588,
+0.6014,
+0.7205
+],
+"S3_all_nodes|classifier|XGB|none|oe_60": [
+0.9372,
+0.8558,
+1.0195
+],
+"S3_all_nodes|classifier|XGB|smote|uno_c": [
+0.6586,
+0.6279,
+0.6854
+],
+"S3_all_nodes|classifier|XGB|smote|ipa_36": [
+-0.0004,
+-0.102,
+0.0777
+],
+"S3_all_nodes|classifier|XGB|smote|ipa_60": [
+0.119,
+0.0419,
+0.1808
+],
+"S3_all_nodes|classifier|XGB|smote|oe_36": [
+0.6546,
+0.5979,
+0.7162
+],
+"S3_all_nodes|classifier|XGB|smote|oe_60": [
+0.9311,
+0.8497,
+1.0128
+],
+"S3_all_nodes|survival|Cox|none|uno_c": [
+0.6453,
+0.6136,
+0.6742
+],
+"S3_all_nodes|survival|Cox|none|ipa_36": [
+0.1342,
+0.0884,
+0.1765
+],
+"S3_all_nodes|survival|Cox|none|ipa_60": [
+0.1096,
+0.0355,
+0.1669
+],
+"S3_all_nodes|survival|Cox|none|oe_36": [
+1.0573,
+0.9612,
+1.1581
+],
+"S3_all_nodes|survival|Cox|none|oe_60": [
+1.0918,
+1.0002,
+1.1907
+],
+"S3_all_nodes|survival|GBS|none|uno_c": [
+0.6528,
+0.6224,
+0.6809
+],
+"S3_all_nodes|survival|GBS|none|ipa_36": [
+0.151,
+0.1036,
+0.1955
+],
+"S3_all_nodes|survival|GBS|none|ipa_60": [
+0.1193,
+0.0437,
+0.1872
+],
+"S3_all_nodes|survival|GBS|none|oe_36": [
+0.9754,
+0.8892,
+1.0657
+],
+"S3_all_nodes|survival|GBS|none|oe_60": [
+1.0158,
+0.9278,
+1.1045
+]
+}

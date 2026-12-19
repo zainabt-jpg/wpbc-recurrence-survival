@@ -1,0 +1,14 @@
+Characteristic,Rotterdam (development),GBSG (external validation)
+Patients,1546,686
+Recurrences or deaths,965,299
+Median follow-up of event-free patients (months),84.00,47.41
+Event-free patients censored before 36 months,13,131
+Event-free patients censored before 60 months,57,280
+Kaplan-Meier risk by 36 months,0.42,0.36
+Kaplan-Meier risk by 60 months,0.56,0.51
+Mean age (years),55.98,53.05
+Postmenopausal (proportion),0.59,0.58
+Tumour > 50 mm (proportion),0.17,0.08
+Grade 3 (proportion),0.76,0.23
+Mean positive nodes (capped at 20),5.16,4.83
+Hormonal therapy (proportion),0.22,0.36

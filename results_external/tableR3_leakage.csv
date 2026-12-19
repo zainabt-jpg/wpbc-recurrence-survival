@@ -1,0 +1,4 @@
+Model,SMOTE inside training folds,SMOTE before split,Inflation
+Logistic regression,0.709 (0.681 to 0.737),0.710 (0.683 to 0.736),+0.001
+Random forest,0.698 (0.670 to 0.727),0.777 (0.754 to 0.800),+0.078
+XGBoost,0.703 (0.672 to 0.734),0.770 (0.750 to 0.791),+0.067
