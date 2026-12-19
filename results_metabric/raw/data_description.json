@@ -1,0 +1,18 @@
+{
+ "n": 1904,
+ "events": 936,
+ "median_followup_censored": 180.0,
+ "censored_before_60": 60,
+ "km_risk_60": 0.22056652850166858,
+ "censored_before_120": 256,
+ "km_risk_120": 0.4125291298246577,
+ "mean_MKI67": 6.210827652145834,
+ "mean_EGFR": 6.237203209590511,
+ "mean_PGR": 10.765364008039988,
+ "mean_ERBB2": 5.8728155954545285,
+ "mean_hormonal_therapy": 0.6165966386554622,
+ "mean_radiotherapy": 0.5971638655462185,
+ "mean_chemotherapy": 0.20798319327731093,
+ "mean_ER_positive": 0.7589285714285714,
+ "mean_age": 61.08705358645495
+}

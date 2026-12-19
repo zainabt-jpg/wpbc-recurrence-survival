@@ -7,3 +7,4 @@ xgboost==3.4.1
 matplotlib==3.11.2
 joblib
 scikit-survival==0.28.0
+h5py
