@@ -1,0 +1,15 @@
+{
+ "n": 198,
+ "recurrences": 47,
+ "missing_lymph_nodes": 4,
+ "median_followup_nonrecurrent": 55.0,
+ "censored_before_24": 39,
+ "events_by_24": 29,
+ "km_risk_24": 0.16155607962407126,
+ "censored_before_36": 56,
+ "events_by_36": 35,
+ "km_risk_36": 0.20353459428643106,
+ "censored_before_60": 85,
+ "events_by_60": 42,
+ "km_risk_60": 0.261794947525269
+}
